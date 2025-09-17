@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Resmi Desa Labuandiri</title>
+  <style>
+    :root{
+      --green:#0b6b2b;
+      --light:#f4f9f4;
+      --muted:#666;
+    }
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: var(--light); color:#111; }
+    .container{ max-width:1000px; margin: auto; background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+    header { background: var(--green); color: white; padding: 28px 20px; text-align: center; }
+    nav { background: #14803a; padding: 10px; text-align: center; }
+    nav a { color: white; margin: 0 12px; text-decoration: none; font-weight: 600; }
+    nav a:hover { text-decoration: underline; }
+    section { padding: 28px 20px; }
+    h2 { color: var(--green); margin-top: 0; }
+    .grid{ display:flex; gap:20px; flex-wrap:wrap; }
+    .card{ flex:1 1 300px; background:#fff; padding:16px; border:1px solid #eee; border-radius:6px; }
+    footer { background: #222; color: white; text-align: center; padding: 18px; margin-top: 20px; }
+    .logo{ width:80px; height:80px; border-radius:50%; background:white; display:inline-block; margin-bottom:8px; }
+    @media(max-width:600px){ .grid{ flex-direction:column; } nav{ font-size:14px; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo" aria-hidden="true"></div>
+      <h1>Website Resmi Desa Labuandiri</h1>
+      <p>Kecamatan Siotapina, Kabupaten Buton</p>
+    </header>
+
+    <nav>
+      <a href="#home">Beranda</a>
+      <a href="#profil">Profil Desa</a>
+      <a href="#pemerintahan">Pemerintahan</a>
+      <a href="#potensi">Potensi Desa</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+
+    <section id="home">
+      <h2>Selamat Datang</h2>
+      <p>Selamat datang di Website Resmi Desa Labuandiri. Website ini dibuat untuk memberikan informasi seputar desa, potensi, dan kegiatan pemerintahan desa kepada masyarakat.</p>
+    </section>
+
+    <section id="profil">
+      <h2>Profil Desa</h2>
+      <p><strong>Sejarah:</strong> Desa Labuandiri merupakan salah satu desa di Kecamatan Siotapina, Kabupaten Buton.</p>
+      <p><strong>Visi:</strong> Mewujudkan desa yang maju, mandiri, dan sejahtera.</p>
+      <p><strong>Misi:</strong> Peningkatan pelayanan masyarakat, penguatan ekonomi desa, serta pembangunan berkelanjutan.</p>
+    </section>
+
+    <section id="pemerintahan">
+      <h2>Pemerintahan Desa</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Struktur Organisasi</h3>
+          <ul>
+            <li>Kepala Desa</li>
+            <li>Sekretaris Desa</li>
+            <li>Kaur dan Kasi</li>
+            <li>Kepala Dusun</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Kontak Kantor</h3>
+          <p>Alamat: Desa Labuandiri, Kecamatan Siotapina, Kabupaten Buton</p>
+          <p>Email: <a href="mailto:labuandiri.desa@gmail.com">labuandiri.desa@gmail.com</a></p>
+          <p>Telepon: 08xx-xxxx-xxxx</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="potensi">
+      <h2>Potensi Desa</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Pertanian</h3>
+          <p>Potensi lahan dan produktivitas pertanian yang mendukung ketahanan pangan lokal.</p>
+        </div>
+        <div class="card">
+          <h3>Perikanan</h3>
+          <p>Kegiatan perikanan lokal yang menjadi sumber mata pencaharian warga.</p>
+        </div>
+        <div class="card">
+          <h3>UMKM</h3>
+          <p>Usaha mikro skala rumah tangga seperti kerajinan, olahan pangan, dan perdagangan kecil.</p>
+        </div>
+        <div class="card">
+          <h3>Pariwisata</h3>
+          <p>Potensi wisata alami dan budaya yang dapat dikembangkan.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontak">
+      <h2>Kontak</h2>
+      <p><strong>Kantor Desa:</strong> Desa Labuandiri, Kecamatan Siotapina, Kabupaten Buton</p>
+      <p><strong>Email:</strong> <a href="mailto:labuandiri.desa@gmail.com">labuandiri.desa@gmail.com</a></p>
+      <p><strong>Telepon:</strong> 08xx-xxxx-xxxx</p>
+      <p><strong>Koordinat:</strong> -5.3453389, 123.1379694</p>
+    </section>
+
+    <footer>
+      <p>&copy; 2025 Pemerintah Desa Labuandiri</p>
+    </footer>
+  </div>
+</body>
+</html>
